@@ -1,0 +1,2 @@
+frontend_path: /var/www/html
+backend_port: 8000

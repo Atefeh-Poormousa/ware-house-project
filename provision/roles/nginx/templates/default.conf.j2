@@ -1,0 +1,13 @@
+server {
+    listen 80;
+    root {{ frontend_path }};
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location /api {
+        proxy_pass http://127.0.0.1:{{ backend_port }};
+    }
+}

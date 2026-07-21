@@ -1,0 +1,1 @@
+{"virtualbox":{"/vagrant":{"guestpath":"/vagrant","hostpath":"E:/Dev/project/backend-scaling-challenges","disabled":false,"__vagrantfile":true},"/var/www/backend":{"guestpath":"/var/www/backend","hostpath":"E:/Dev/project/backend-scaling-challenges/project","disabled":false,"__vagrantfile":true}}}

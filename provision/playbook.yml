@@ -1,0 +1,8 @@
+- hosts : ware-house-vm
+  become: yes
+  roles:
+    - nginx
+    - PHP
+#    - backend
+    - docker
+#    - mysql

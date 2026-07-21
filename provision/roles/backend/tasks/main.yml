@@ -1,0 +1,11 @@
+- name: install composer globally
+  shell: |
+    curl -sS https://getcomposer.org/installer | php
+    mv composer.phar /usr/local/bin/composer
+  args:
+    creates: /usr/local/bin/composer
+
+- name: install composer dependencies
+  shell: composer install
+  args:
+    chdir: "/var/www/backend"

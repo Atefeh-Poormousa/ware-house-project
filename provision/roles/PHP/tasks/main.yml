@@ -1,0 +1,18 @@
+- name: Add ondrej/php PPA
+  apt_repository:
+    repo: ppa:ondrej/php
+    state: present
+    update_cache: yes
+
+- name: Install PHP 8.2 and extensions
+  apt:
+    name:
+      - php8.2
+      - php8.2-cli
+      - php8.2-common
+      - php8.2-mbstring
+      - php8.2-xml
+      - php8.2-curl
+      - php8.2-mysql
+    state: present
+    update_cache: yes
