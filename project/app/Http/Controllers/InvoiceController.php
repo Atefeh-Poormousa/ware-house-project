@@ -2,8 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Application\Invoice\Services\InvoiceService;
 use App\Models\Order;
-use App\Services\Invoice\InvoiceService;
 use Illuminate\Http\Request;
 
 class InvoiceController extends Controller
